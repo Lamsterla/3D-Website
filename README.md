@@ -27,26 +27,25 @@ An immersive, scroll-driven car showcase website inspired by Ferrari's web desig
 ## 📁 Project Structure
 
 ```
-├── header.php              # Shared header/navigation include
-├── index.php                # Homepage (this file)
-├── engine.php                # Engine detail page
-├── wheels.php                 # Wheels detail page
-├── aero.php                   # Aerodynamics detail page
-├── main.js                    # Core JS: canvas sequence, scroll effects, counters
-├── img/
-│   ├── discover_hero.png
-│   ├── engine_hero.png
-│   ├── tech_hero.png
-│   ├── engine_g1.png
-│   ├── engine_g2.png
-│   ├── wheels_hero.png
-│   ├── aero_hero.png
-│   └── ...                    # Additional frame sequence images
-└── css/
-    └── style.css              # (or equivalent stylesheet)
+├── css/
+│   └── style.css              # Stylesheet
+├── ezgif-5b91088a17aa5693-jpg/ # Exported frame sequence used for the canvas scroll animation
+├── gadi/                       # Project-specific assets/module
+├── img/                        # Hero, background, and section images
+├── js/                         # JavaScript modules
+├── header.php                  # Shared header/navigation include
+├── index.php                   # Homepage
+├── aero.php                    # Aerodynamics detail page
+├── engine.php                  # Engine detail page
+├── wheels.php                  # Wheels detail page
+├── engine_g1.png                # Engine gallery image
+├── engine_g2.png                # Engine gallery image
+├── main.js                     # Core JS: canvas sequence, scroll effects, counters
+├── style.css                   # Root stylesheet
+└── README.md
 ```
 
-> Note: Update this structure section to match your actual file/folder layout if it differs.
+> Note: `ezgif-5b91088a17aa5693-jpg/` holds the exported frame-by-frame image sequence (converted via ezgif) used to drive the canvas scroll animation.
 
 ## 🎬 How the Canvas 3D Scroll Effect Works
 
